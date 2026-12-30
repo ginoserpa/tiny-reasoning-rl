@@ -2,4 +2,11 @@
 name = "tiny-reasoning-rl"
 version = "0.1.0"
 requires-python = ">=3.11"
-dependencies = []
+dependencies = [
+    "numpy>=2.4.6",
+]
+
+[dependency-groups]
+dev = [
+    "icecream>=2.3.1",
+]
