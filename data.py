@@ -5,6 +5,8 @@ import numpy as np
 # 8+-3? Seems confusing for the model (or --?)
 # Answer when printing scan for +- and -- (strip spaces ) and only print the result
 
+# If this works maybe the operations could be the operations on a non commutative group, just * . That would be interesting
+
 def operate(operator, first, second):
     if operator not in ['+','-','*']:
         raise TypeError("Must be a valid operator")
