@@ -34,7 +34,7 @@ def build_problem_string(problem_numbers, target, str_op_list):
     print('Nums: '+ number_string + 
           " | Target: "+ str(target) + 
           " <think> " + str_op + " </think> "+
-          "<answer>"+""+"</answer> <eos>")
+          "<answer> " + "" + " </answer> <eos>")
     return
 
 
@@ -44,6 +44,7 @@ integer_limit = 13
 
 integers = np.array( [i for i in range(1, integer_limit)])
 ic(integers)
+print() 
 
 operations = ['+', '-', '*']
 
